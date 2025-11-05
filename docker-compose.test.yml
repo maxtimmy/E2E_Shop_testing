@@ -1,0 +1,21 @@
+services:
+  mailhog:
+    image: mailhog/mailhog:v1.0.1
+    ports: ["1025:1025", "8025:8025"]
+
+  payments-mock:
+    build: ./integrations/payments_mock
+    environment:
+      - PORT=9001
+    ports: ["9001:9001"]
+
+  shipping-mock:
+    build: ./integrations/shipping_mock
+    environment:
+      - PORT=9002
+    ports: ["9002:9002"]
+
+  # demo-shop (опционально, если есть внешний сервис, поменяйте BASE_URL)
+  # shop:
+  #   image: some/demo-shop:latest
+  #   ports: ["8080:8080"]
