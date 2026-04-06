@@ -1,12 +1,18 @@
-# E2E Shop Quality
-Комплексный набор автотестов для интернет‑магазина: API + UI + контракты + письма + платежные вебхуки + i18n + визуальные снапшоты.
+This project demonstrates how to test a real production-like system:
+- isolated environments
+- reproducible tests
+- no dependency on external services
 
-## Что внутри
-- API: httpx + pytest, моки через pytest-httpx/respx, валидация jsonschema и OpenAPI (schemathesis).
-- UI: Playwright (Python), Page Object'ы, скриншоты, базовые a11y-проверки.
-- Письма: проверка контента через MailHog API.
-- Платежи/Доставка: простые моки и вебхуки (FastAPI), docker-compose для локального контура.
-- CI: GitHub Actions — прогон API и UI, выгрузка отчётов и артефактов.
+# 🧪 Full-stack QA Testing Framework
+
+Covers:
+- API testing
+- UI testing (Playwright)
+- Contract testing (schemathesis)
+- Email testing (MailHog)
+- Mocked integrations
+
+
 
 ## Быстрый старт (локально)
 ```bash
